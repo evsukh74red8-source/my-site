@@ -1,112 +1,110 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CorebusePro — Инженерные решения и AI</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Диагностика, электрика и электроника легкового и грузового транспорта, автобусов и спецтехники.">
+  <title>Диагностический центр — диагностика и ремонт транспорта</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#home" aria-label="Диагностический центр">
+      <span class="brand-line">ДИАГНОСТИЧЕСКИЙ <b>ЦЕНТР</b></span>
+      <span class="brand-caption">Диагностика · Электрика · Электроника</span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="nav">
+      <a class="active" href="#home">Главная</a>
+      <a href="#services">Услуги</a>
+      <a href="#engineering">Инженерия</a>
+      <a href="#equipment">Оборудование</a>
+      <a href="#about">О центре</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <a class="max-link" href="#contact" aria-label="Связаться через MAX"><img class="max-logo" src="images/max-logo.png" alt="MAX"></a>
+    <a class="book" href="#contact"><span class="calendar">▣</span> Записаться на диагностику</a>
+  </div>
+</header>
 
-    <div class="bg-blobs">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
+<main>
+<section class="hero" id="home">
+  <div class="hero-art" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <div class="hero-title">ДИАГНОСТИКА <em>ТРАНСПОРТА</em></div>
+    <div class="hero-ribbon">ДИАГНОСТИЧЕСКИЙ <b>ЦЕНТР</b></div>
+    <h1>Диагностика • Электрика • Электроника</h1>
+    <p>Легковые, грузовые автомобили,<br>автобусы и спецтехника</p>
+    <div class="hero-buttons">
+      <a class="btn orange" href="#services"><span>⚒</span> Наши услуги</a>
+      <a class="btn outline" href="#about"><span class="play">▶</span> О центре</a>
     </div>
+  </div>
+</section>
 
-    <header class="nav">
-        <div class="container nav-inner">
-            <a href="#" class="logo">Corebuse<span>Pro</span></a>
-            <nav class="nav-links">
-                <a href="#services">Услуги</a>
-                <a href="#about">О нас</a>
-                <a href="#contact">Контакты</a>
-            </nav>
-            <div class="status">
-                <span class="pulse"></span> Системы онлайн
-            </div>
-        </div>
-    </header>
+<section class="quick-services" id="services">
+  <a class="quick-item" href="#equipment"><span class="quick-icon">▣</span><span>Компьютерная<br>диагностика</span></a>
+  <a class="quick-item" href="#equipment"><span class="quick-icon">ϟ</span><span>Ремонт<br>электрики</span></a>
+  <a class="quick-item" href="#engineering"><span class="quick-icon">▦</span><span>Ремонт электроники<br><small>(ЭБУ, блоки, CAN)</small></span></a>
+  <a class="quick-item" href="#equipment"><span class="quick-icon">⌘</span><span>Диагностика<br>CAN и шин данных</span></a>
+  <a class="quick-item" href="#contact"><span class="quick-icon">⚙</span><span>Поиск и устранение<br>неисправностей</span></a>
+</section>
 
-    <section class="hero">
-        <div class="container">
-            <h1 class="hero-title">
-                Инженерия,<br>
-                которая <span class="gradient-text">работает</span>
-            </h1>
-            <p class="hero-sub">
-                <span id="typed"></span><span class="cursor">|</span>
-            </p>
-            <div class="hero-actions">
-                <a href="#services" class="btn btn-primary">Наши услуги</a>
-                <a href="#contact" class="btn btn-ghost">Обсудить проект</a>
-            </div>
-        </div>
-    </section>
+<section class="vehicle-cards">
+  <a class="vehicle-card" href="#contact">
+    <div class="vehicle-head"><span class="vehicle-icon">🚘</span><h2>Легковой<br>транспорт</h2><span class="arrow">›</span></div>
+    <p>Диагностика, электрика, электроника, ремонт электронных систем</p>
+  </a>
+  <a class="vehicle-card" href="#contact">
+    <div class="vehicle-head"><span class="vehicle-icon">🚚</span><h2>Грузовой<br>транспорт и автобусы</h2><span class="arrow">›</span></div>
+    <p>Диагностика и ремонт систем грузового транспорта и автобусов.</p>
+  </a>
+  <a class="vehicle-card" href="#contact">
+    <div class="vehicle-head"><span class="vehicle-icon">🏗</span><h2>Спецтехника<br>и строительные машины</h2><span class="arrow">›</span></div>
+    <p>Диагностика, ремонт электрооборудования и электронных систем</p>
+  </a>
+</section>
 
-    <div class="marquee">
-        <div class="marquee-track">
-            <span>PCB-дизайн</span><span>•</span><span>Нейросети</span><span>•</span><span>Диагностика ЭБУ</span><span>•</span><span>Осциллограф</span><span>•</span><span>Python</span><span>•</span><span>LLM-агенты</span><span>•</span><span>Печатные платы</span><span>•</span><span>Cloudflare</span><span>•</span>
-            <span>PCB-дизайн</span><span>•</span><span>Нейросети</span><span>•</span><span>Диагностика ЭБУ</span><span>•</span><span>Осциллограф</span><span>•</span><span>Python</span><span>•</span><span>LLM-агенты</span><span>•</span><span>Печатные платы</span><span>•</span><span>Cloudflare</span><span>•</span>
-        </div>
+<section class="engineering" id="engineering">
+  <img src="images/pcb-detail.jpg" alt="Электронная плата и компоненты" class="pcb-image">
+  <div class="engineering-copy">
+    <div class="section-kicker">ИНЖЕНЕРНОЕ НАПРАВЛЕНИЕ</div>
+    <h2>Инженерные разработки</h2>
+    <p>Собственные решения для диагностики и сервиса транспорта: проектирование электроники, разработка устройств и программного обеспечения.</p>
+    <div class="engineering-points">
+      <span>✓ Диагностические интерфейсы</span>
+      <span>✓ Проектирование PCB</span>
+      <span>✓ ПО и инструменты</span>
     </div>
+  </div>
+</section>
 
-    <section id="services" class="section">
-        <div class="container">
-            <h2 class="section-title reveal">Что мы делаем</h2>
-            <div class="grid">
-                <article class="card reveal">
-                    <div class="card-icon">⚡</div>
-                    <h3>Диагностика авто</h3>
-                    <p>Сканеры, осциллографы, чтение и прошивка ЭБУ, ремонт электронных систем.</p>
-                </article>
-                <article class="card reveal">
-                    <div class="card-icon">🔧</div>
-                    <h3>Проектирование электроники</h3>
-                    <p>Схемы и печатные платы. От идеи до готового устройства.</p>
-                </article>
-                <article class="card reveal">
-                    <div class="card-icon">🤖</div>
-                    <h3>ИИ-агенты</h3>
-                    <p>Локальные LLM-системы для инженерных задач.</p>
-                </article>
-                <article class="card reveal">
-                    <div class="card-icon">💻</div>
-                    <h3>Разработка ПО</h3>
-                    <p>Электронные системы, скрипты автоматизации, интеграции с оборудованием.</p>
-                </article>
-            </div>
-        </div>
-    </section>
+<section class="lower-sections" id="equipment">
+  <div class="lower-block">
+    <div class="section-kicker">ТЕХНИЧЕСКИЕ ВОЗМОЖНОСТИ</div>
+    <h2>Оборудование и диагностика</h2>
+    <p>Использование диагностического оборудования, измерительных приборов и анализа электрических сигналов для поиска причин неисправностей.</p>
+  </div>
+  <div class="lower-block" id="about">
+    <div class="section-kicker">О ЦЕНТРЕ</div>
+    <h2>Инженерный подход к каждой задаче</h2>
+    <p>Последовательная проверка систем, анализ параметров и поиск первопричины неисправности — вместо замены деталей наугад.</p>
+  </div>
+</section>
 
-    <section id="about" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title reveal">О нас</h2>
-            <p class="about-text reveal">
-                Сертифицированные специалисты по работе с AI. Инженеры электронных систем автомобилей: электронщики, программисты, диагносты. Превращаем сложные технические задачи в работающие решения.
-            </p>
-            <div class="stats reveal">
-                <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">направления</span></div>
-                <div class="stat"><span class="stat-num" data-target="24">0</span><span class="stat-label">часа доступности AI</span></div>
-                <div class="stat"><span class="stat-num" data-target="100">0</span><span class="stat-label">% локальные модели</span></div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section">
-        <div class="container contact-box reveal">
-            <h2 class="section-title">Связаться</h2>
-            <p>Напишите нам — обсудим ваш проект и найдём оптимальное решение.</p>
-            <a href="mailto:evsukh74red8@gmail.com" class="btn btn-primary btn-big">Написать на почту</a>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <p>© 2026 CorebusePro · Сделано на Cloudflare Pages</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<section class="contact" id="contact">
+  <div>
+    <div class="section-kicker">КОНТАКТЫ</div>
+    <h2>Записаться на диагностику</h2>
+    <p>Свяжитесь с нами, чтобы обсудить неисправность или техническую задачу.</p>
+  </div>
+  <a class="btn orange" href="mailto:evsukh74red8@gmail.com">Написать нам <span>↗</span></a>
+</section>
+</main>
+<footer class="footer"><span>Диагностика · Электрика · Электроника</span><span>© <span id="year">2026</span></span></footer>
+<script src="script.js"></script>
 </body>
 </html>
